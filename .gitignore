@@ -1,0 +1,17 @@
+
+memory/mysql_config.yml
+data/
+db/
+
+# python运行缓存
+__pycache__/
+*.pyc
+
+# IDE配置
+.idea/
+*.iml
+
+
+
+*.db
+*.sqlite
